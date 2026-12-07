@@ -3,7 +3,7 @@ I'm Suravi, an undergraduate and a full-stack developer.<br>I'm looking for:<br>
 
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Suravi Sehgal) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]([https://linkedin.com/in/Suravi Sehgal](https://www.linkedin.com/in/suravisehgal/ )) 
 ![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:suravisehgal@gmail.com) 
 
 # 💻 Tech Stack:
