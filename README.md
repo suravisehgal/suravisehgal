@@ -1,14 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:110d1f,50:1b1333,100:110d1f&height=210&section=header&text=Suravi%20Sehgal&fontSize=52&fontColor=f8f7fc&fontAlignY=40&desc=Full-Stack%20Developer%20%26%20Open-Source%20Builder&descSize=18&descColor=c084fc&descAlignY=63&stroke=f472b6&strokeWidth=1" width="100%" alt="Suravi Sehgal banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:110d1f,40:1b1333,75:c084fc,100:110d1f&height=230&section=header&text=Suravi%20Sehgal&fontSize=52&fontColor=f8f7fc&fontAlignY=38&desc=Full-Stack%20Developer%20%26%20Open-Source%20Builder&descSize=18&descColor=f8f7fc&descAlignY=62&animation=twinkling" width="100%" alt="Suravi Sehgal banner" />
 </div>
 
-<p align="center">
-  <strong>Focus:</strong>
-  <code>full-stack web systems &amp; APIs</code> &nbsp;·&nbsp;
-  <code>cross-platform Flutter mobile apps</code> &nbsp;·&nbsp;
-  <code>AI workflows &amp; open-source pipelines</code> &nbsp;·&nbsp;
-  <code>clean DSA problem solving in Python</code>
-</p>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=1600&pause=6000&color=c084fc&background=110d1f&center=true&vCenter=true&multiline=true&repeat=false&width=760&height=136&lines=%E2%9C%A6%20full-stack%20web%20systems%20%26%20APIs;%E2%9C%A6%20cross-platform%20Flutter%20mobile%20apps;%E2%9C%A6%20AI%20workflows%20%26%20open-source%20pipelines;%E2%9C%A6%20clean%20DSA%20problem%20solving%20in%20Python" alt="Focus Areas" />
+</div>
 
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-19132c?style=for-the-badge&logo=typescript&logoColor=38bdf8" alt="TypeScript">
@@ -27,150 +23,158 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-yl2w.vercel.app/">Portfolio</a> &nbsp;|&nbsp;
-  <a href="https://www.linkedin.com/in/suravisehgal/">LinkedIn</a> &nbsp;|&nbsp;
-  <a href="mailto:suravisehgal@gmail.com">Email</a> &nbsp;|&nbsp;
-  <a href="https://github.com/suravisehgal?tab=repositories">All repositories</a>
+  <a href="https://portfolio-yl2w.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-c084fc?style=for-the-badge&logo=vercel&logoColor=110d1f" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/suravisehgal/"><img src="https://img.shields.io/badge/LinkedIn-f472b6?style=for-the-badge&logo=linkedin&logoColor=110d1f" alt="LinkedIn"></a>
+  <a href="mailto:suravisehgal@gmail.com"><img src="https://img.shields.io/badge/Email-38bdf8?style=for-the-badge&logo=gmail&logoColor=110d1f" alt="Email"></a>
+  <a href="https://github.com/suravisehgal?tab=repositories"><img src="https://img.shields.io/badge/All%20Repositories-19132c?style=for-the-badge&logo=github&logoColor=c084fc" alt="All repositories"></a>
 </p>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:110d1f,50:c084fc,100:110d1f&height=3" width="100%" alt="divider" />
+</div>
 
 ## Projects
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <sub>01 · DECISION INTELLIGENCE</sub><br>
-      <b><a href="https://github.com/suravisehgal/Aegis-stimulation-of-global-trade">SENTINEL (Aegis)</a></b><br><br>
-      AI decision-intelligence platform modeling global energy chokepoints, geopolitical supply shocks, and executable response plans.<br><br>
-      <sub>Global trade simulation · real-time crisis modeling</sub><br>
-      <code>Next.js</code> &nbsp;<code>TypeScript</code> &nbsp;<code>AI Systems</code>
+      <a href="https://github.com/suravisehgal/Aegis-stimulation-of-global-trade">
+        <img src="https://github-readme-stats.shion.dev/api/pin/?username=suravisehgal&repo=Aegis-stimulation-of-global-trade&bg_color=110d1f&border_color=2d234a&title_color=c084fc&text_color=b6adc9&icon_color=f472b6&border_radius=12" width="100%" alt="SENTINEL (Aegis)" />
+      </a><br>
+      <sub><b>01 · DECISION INTELLIGENCE</b> — AI decision-intelligence platform modeling global energy chokepoints, geopolitical supply shocks, and executable response plans.</sub><br>
+      <img src="https://img.shields.io/badge/Next.js-19132c?style=flat-square&labelColor=c084fc" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-19132c?style=flat-square&labelColor=c084fc" alt="TypeScript"> <img src="https://img.shields.io/badge/AI%20Systems-19132c?style=flat-square&labelColor=c084fc" alt="AI Systems">
     </td>
     <td width="50%" valign="top">
-      <sub>02 · FULL-STACK WEB</sub><br>
-      <b><a href="https://github.com/suravisehgal/Cafe_Management_System">Velvet &amp; Bean Café</a></b><br><br>
-      End-to-end 3-tier café operations app managing live customer orders, menu inventory, and dining table workflows.<br><br>
-      <sub>Live demo on Vercel · Express + MySQL 8.0</sub><br>
-      <code>JavaScript</code> &nbsp;<code>Node.js</code> &nbsp;<code>MySQL</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>03 · AGENTIC VISION</sub><br>
-      <b><a href="https://github.com/suravisehgal/ExamShield">ExamShield</a></b><br><br>
-      Human-centered agentic vision proctoring system built with OpenCV 5 and cloud-optimized AWS Graviton inference.<br><br>
-      <sub>OpenCV 5 AI Hackathon · AWS Graviton</sub><br>
-      <code>OpenCV 5</code> &nbsp;<code>Python</code> &nbsp;<code>AWS</code>
-    </td>
-    <td width="50%" valign="top">
-      <sub>04 · CYBERSECURITY AI</sub><br>
-      <b><a href="https://github.com/suravisehgal/Botnet_Detection">NETGUARD IoT</a></b><br><br>
-      AI-powered IoT botnet detection and threat telemetry platform with dual-detection engine, RBAC, and forensic incident workflows.<br><br>
-      <sub>IoT threat telemetry · dual-detection engine</sub><br>
-      <code>Cybersecurity</code> &nbsp;<code>AI/ML</code> &nbsp;<code>Backend</code>
+      <a href="https://github.com/suravisehgal/Cafe_Management_System">
+        <img src="https://github-readme-stats.shion.dev/api/pin/?username=suravisehgal&repo=Cafe_Management_System&bg_color=110d1f&border_color=2d234a&title_color=f472b6&text_color=b6adc9&icon_color=f472b6&border_radius=12" width="100%" alt="Velvet & Bean Café" />
+      </a><br>
+      <sub><b>02 · FULL-STACK WEB</b> — End-to-end 3-tier café operations app managing live customer orders, menu inventory, and dining table workflows.</sub><br>
+      <img src="https://img.shields.io/badge/JavaScript-19132c?style=flat-square&labelColor=f472b6" alt="JavaScript"> <img src="https://img.shields.io/badge/Node.js-19132c?style=flat-square&labelColor=f472b6" alt="Node.js"> <img src="https://img.shields.io/badge/MySQL-19132c?style=flat-square&labelColor=f472b6" alt="MySQL">
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub>05 · RISK &amp; NAVIGATION</sub><br>
-      <b><a href="https://github.com/suravisehgal/Polaris">POLARIS</a></b><br><br>
-      Polar intelligence, risk assessment, and intelligent navigation platform pairing a Python FastAPI engine with Next.js.<br><br>
-      <sub>Python 3.13 + FastAPI · Next.js 16 frontend</sub><br>
-      <code>Python</code> &nbsp;<code>FastAPI</code> &nbsp;<code>Next.js</code>
+      <a href="https://github.com/suravisehgal/ExamShield">
+        <img src="https://github-readme-stats.shion.dev/api/pin/?username=suravisehgal&repo=ExamShield&bg_color=110d1f&border_color=2d234a&title_color=38bdf8&text_color=b6adc9&icon_color=f472b6&border_radius=12" width="100%" alt="ExamShield" />
+      </a><br>
+      <sub><b>03 · AGENTIC VISION</b> — Human-centered agentic vision proctoring system built with OpenCV 5 and cloud-optimized AWS Graviton inference.</sub><br>
+      <img src="https://img.shields.io/badge/OpenCV%205-19132c?style=flat-square&labelColor=38bdf8" alt="OpenCV 5"> <img src="https://img.shields.io/badge/Python-19132c?style=flat-square&labelColor=38bdf8" alt="Python"> <img src="https://img.shields.io/badge/AWS-19132c?style=flat-square&labelColor=38bdf8" alt="AWS">
     </td>
     <td width="50%" valign="top">
-      <sub>06 · AI WORKSPACE</sub><br>
-      <b><a href="https://github.com/suravisehgal/mira-ai_iworkspace">Mira Workspace OS</a></b><br><br>
-      Context-aware AI workspace connecting applications, planning multi-step workflows, and keeping humans in control of execution.<br><br>
-      <sub>Multi-step workflow planning · human-in-the-loop</sub><br>
-      <code>AI Agents</code> &nbsp;<code>Workspace</code> &nbsp;<code>Workflow</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>07 · SIGNAL INTERFACE</sub><br>
-      <b><a href="https://github.com/suravisehgal/Side_Scan_Sonar">Side Scan Sonar</a></b><br><br>
-      Modern Next.js &amp; TypeScript web interface engineered for exploring and analyzing underwater side-scan sonar imagery.<br><br>
-      <sub>Strict TypeScript architecture · interactive canvas</sub><br>
-      <code>TypeScript</code> &nbsp;<code>Next.js</code> &nbsp;<code>React</code>
-    </td>
-    <td width="50%" valign="top">
-      <sub>08 · ROUTE SAFETY</sub><br>
-      <b><a href="https://github.com/suravisehgal/Safestep">SafeStep</a></b><br><br>
-      TypeScript &amp; Next.js route safety web application built for evaluating urban pathways and safer navigation choices.<br><br>
-      <sub>Next.js + TypeScript · safety-first routing</sub><br>
-      <code>TypeScript</code> &nbsp;<code>Next.js</code> &nbsp;<code>Safety</code>
+      <a href="https://github.com/suravisehgal/Botnet_Detection">
+        <img src="https://github-readme-stats.shion.dev/api/pin/?username=suravisehgal&repo=Botnet_Detection&bg_color=110d1f&border_color=2d234a&title_color=a78bfa&text_color=b6adc9&icon_color=f472b6&border_radius=12" width="100%" alt="NETGUARD IoT" />
+      </a><br>
+      <sub><b>04 · CYBERSECURITY AI</b> — AI-powered IoT botnet detection and threat telemetry platform with dual-detection engine, RBAC, and forensic incident workflows.</sub><br>
+      <img src="https://img.shields.io/badge/Cybersecurity-19132c?style=flat-square&labelColor=a78bfa" alt="Cybersecurity"> <img src="https://img.shields.io/badge/AI%2FML-19132c?style=flat-square&labelColor=a78bfa" alt="AI/ML"> <img src="https://img.shields.io/badge/Backend-19132c?style=flat-square&labelColor=a78bfa" alt="Backend">
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub>09 · EDTECH SYSTEM</sub><br>
-      <b><a href="https://github.com/suravisehgal/Class-Harmony-Maker">Class Harmony Maker</a></b><br><br>
-      School management platform to organize teacher profiles, assign classrooms, and track daily student attendance accurately.<br><br>
-      <sub>Attendance &amp; roster tracking · school workflows</sub><br>
-      <code>EdTech</code> &nbsp;<code>Management</code> &nbsp;<code>Full-Stack</code>
+      <a href="https://github.com/suravisehgal/Polaris">
+        <img src="https://github-readme-stats.shion.dev/api/pin/?username=suravisehgal&repo=Polaris&bg_color=110d1f&border_color=2d234a&title_color=34d399&text_color=b6adc9&icon_color=f472b6&border_radius=12" width="100%" alt="POLARIS" />
+      </a><br>
+      <sub><b>05 · RISK &amp; NAVIGATION</b> — Polar intelligence, risk assessment, and intelligent navigation platform pairing a Python FastAPI engine with Next.js.</sub><br>
+      <img src="https://img.shields.io/badge/Python-19132c?style=flat-square&labelColor=34d399" alt="Python"> <img src="https://img.shields.io/badge/FastAPI-19132c?style=flat-square&labelColor=34d399" alt="FastAPI"> <img src="https://img.shields.io/badge/Next.js-19132c?style=flat-square&labelColor=34d399" alt="Next.js">
     </td>
     <td width="50%" valign="top">
-      <sub>10 · FLUTTER MOBILE</sub><br>
-      <b><a href="https://github.com/suravisehgal/Skincare">Skincare Companion</a></b><br><br>
-      Cross-platform Flutter mobile experience designed for organizing daily skincare routines, regimens, and product notes.<br><br>
-      <sub>Single codebase · iOS &amp; Android ready</sub><br>
-      <code>Flutter</code> &nbsp;<code>Dart</code> &nbsp;<code>Mobile UI</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>11 · FINTECH MOBILE</sub><br>
-      <b><a href="https://github.com/suravisehgal/stock_alerts">Stock Alerts</a></b><br><br>
-      Lightweight Flutter utility for tracking market watchlists and configuring price threshold alerts without noisy dashboards.<br><br>
-      <sub>Fast mobile state · clean watchlist UX</sub><br>
-      <code>Flutter</code> &nbsp;<code>Dart</code> &nbsp;<code>Alerts</code>
-    </td>
-    <td width="50%" valign="top">
-      <sub>12 · PRODUCT DESIGN</sub><br>
-      <b><a href="https://github.com/suravisehgal/PlanAgent-Landing-Page">PlanAgent Web</a></b><br><br>
-      Responsive marketing and documentation portal for an AI-powered planning workspace tailored to students and teams.<br><br>
-      <sub>Editorial layout · responsive HTML &amp; CSS</sub><br>
-      <code>HTML5</code> &nbsp;<code>CSS3</code> &nbsp;<code>UI/UX</code>
+      <a href="https://github.com/suravisehgal/mira-ai_iworkspace">
+        <img src="https://github-readme-stats.shion.dev/api/pin/?username=suravisehgal&repo=mira-ai_iworkspace&bg_color=110d1f&border_color=2d234a&title_color=fb7185&text_color=b6adc9&icon_color=f472b6&border_radius=12" width="100%" alt="Mira Workspace OS" />
+      </a><br>
+      <sub><b>06 · AI WORKSPACE</b> — Context-aware AI workspace connecting applications, planning multi-step workflows, and keeping humans in control of execution.</sub><br>
+      <img src="https://img.shields.io/badge/AI%20Agents-19132c?style=flat-square&labelColor=fb7185" alt="AI Agents"> <img src="https://img.shields.io/badge/Workspace-19132c?style=flat-square&labelColor=fb7185" alt="Workspace"> <img src="https://img.shields.io/badge/Workflow-19132c?style=flat-square&labelColor=fb7185" alt="Workflow">
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub>13 · PERSONAL SITE</sub><br>
-      <b><a href="https://github.com/suravisehgal/portfolio">Developer Portfolio</a></b><br><br>
-      Personal engineering portfolio deployed on Vercel showcasing full-stack projects, technical stack, and direct contact links.<br><br>
-      <sub>Live at portfolio-yl2w.vercel.app</sub><br>
-      <code>JavaScript</code> &nbsp;<code>Vercel</code> &nbsp;<code>Portfolio</code>
+      <a href="https://github.com/suravisehgal/Side_Scan_Sonar">
+        <img src="https://github-readme-stats.shion.dev/api/pin/?username=suravisehgal&repo=Side_Scan_Sonar&bg_color=110d1f&border_color=2d234a&title_color=c084fc&text_color=b6adc9&icon_color=f472b6&border_radius=12" width="100%" alt="Side Scan Sonar" />
+      </a><br>
+      <sub><b>07 · SIGNAL INTERFACE</b> — Modern Next.js &amp; TypeScript web interface engineered for exploring and analyzing underwater side-scan sonar imagery.</sub><br>
+      <img src="https://img.shields.io/badge/TypeScript-19132c?style=flat-square&labelColor=c084fc" alt="TypeScript"> <img src="https://img.shields.io/badge/Next.js-19132c?style=flat-square&labelColor=c084fc" alt="Next.js"> <img src="https://img.shields.io/badge/React-19132c?style=flat-square&labelColor=c084fc" alt="React">
     </td>
     <td width="50%" valign="top">
-      <sub>14 · DATA PIPELINES</sub><br>
-      <b><a href="https://github.com/suravisehgal/suravi_PR1">Docling File Streaming</a></b><br><br>
-      Scalable Python web-page ingestion pipeline adding bind_file_reference file event streaming support under Epic #337.<br><br>
-      <sub>Upstream contribution · Task #344 architecture</sub><br>
-      <code>Python</code> &nbsp;<code>Ingestion</code> &nbsp;<code>Open Source</code>
+      <a href="https://github.com/suravisehgal/Safestep">
+        <img src="https://github-readme-stats.shion.dev/api/pin/?username=suravisehgal&repo=Safestep&bg_color=110d1f&border_color=2d234a&title_color=f472b6&text_color=b6adc9&icon_color=f472b6&border_radius=12" width="100%" alt="SafeStep" />
+      </a><br>
+      <sub><b>08 · ROUTE SAFETY</b> — TypeScript &amp; Next.js route safety web application built for evaluating urban pathways and safer navigation choices.</sub><br>
+      <img src="https://img.shields.io/badge/TypeScript-19132c?style=flat-square&labelColor=f472b6" alt="TypeScript"> <img src="https://img.shields.io/badge/Next.js-19132c?style=flat-square&labelColor=f472b6" alt="Next.js"> <img src="https://img.shields.io/badge/Safety-19132c?style=flat-square&labelColor=f472b6" alt="Safety">
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub>15 · WEB INTERFACE</sub><br>
-      <b><a href="https://github.com/suravisehgal/vyra_false.pods">Vyra Pods</a></b><br><br>
-      Focused HTML/CSS frontend showcase exploring visual product presentation, spacing rhythm, and responsive card layout.<br><br>
-      <sub>Clean markup · responsive visual layout</sub><br>
-      <code>HTML5</code> &nbsp;<code>CSS3</code> &nbsp;<code>Frontend</code>
+      <a href="https://github.com/suravisehgal/Class-Harmony-Maker">
+        <img src="https://github-readme-stats.shion.dev/api/pin/?username=suravisehgal&repo=Class-Harmony-Maker&bg_color=110d1f&border_color=2d234a&title_color=38bdf8&text_color=b6adc9&icon_color=f472b6&border_radius=12" width="100%" alt="Class Harmony Maker" />
+      </a><br>
+      <sub><b>09 · EDTECH SYSTEM</b> — School management platform to organize teacher profiles, assign classrooms, and track daily student attendance accurately.</sub><br>
+      <img src="https://img.shields.io/badge/EdTech-19132c?style=flat-square&labelColor=38bdf8" alt="EdTech"> <img src="https://img.shields.io/badge/Management-19132c?style=flat-square&labelColor=38bdf8" alt="Management"> <img src="https://img.shields.io/badge/Full--Stack-19132c?style=flat-square&labelColor=38bdf8" alt="Full-Stack">
     </td>
     <td width="50%" valign="top">
-      <sub>16 · OPENAPI SPEC</sub><br>
-      <b><a href="https://github.com/suravisehgal/1st-hacktoberfestPR">DigitalOcean OpenAPI</a></b><br><br>
-      Hacktoberfest open-source contribution improving clarity and schema alignment in DigitalOcean public OpenAPI v3 specs.<br><br>
-      <sub>Hacktoberfest PR · API specification</sub><br>
-      <code>OpenAPI v3</code> &nbsp;<code>Docs</code> &nbsp;<code>Open Source</code>
+      <a href="https://github.com/suravisehgal/Skincare">
+        <img src="https://github-readme-stats.shion.dev/api/pin/?username=suravisehgal&repo=Skincare&bg_color=110d1f&border_color=2d234a&title_color=a78bfa&text_color=b6adc9&icon_color=f472b6&border_radius=12" width="100%" alt="Skincare Companion" />
+      </a><br>
+      <sub><b>10 · FLUTTER MOBILE</b> — Cross-platform Flutter mobile experience designed for organizing daily skincare routines, regimens, and product notes.</sub><br>
+      <img src="https://img.shields.io/badge/Flutter-19132c?style=flat-square&labelColor=a78bfa" alt="Flutter"> <img src="https://img.shields.io/badge/Dart-19132c?style=flat-square&labelColor=a78bfa" alt="Dart"> <img src="https://img.shields.io/badge/Mobile%20UI-19132c?style=flat-square&labelColor=a78bfa" alt="Mobile UI">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/suravisehgal/stock_alerts">
+        <img src="https://github-readme-stats.shion.dev/api/pin/?username=suravisehgal&repo=stock_alerts&bg_color=110d1f&border_color=2d234a&title_color=34d399&text_color=b6adc9&icon_color=f472b6&border_radius=12" width="100%" alt="Stock Alerts" />
+      </a><br>
+      <sub><b>11 · FINTECH MOBILE</b> — Lightweight Flutter utility for tracking market watchlists and configuring price threshold alerts without noisy dashboards.</sub><br>
+      <img src="https://img.shields.io/badge/Flutter-19132c?style=flat-square&labelColor=34d399" alt="Flutter"> <img src="https://img.shields.io/badge/Dart-19132c?style=flat-square&labelColor=34d399" alt="Dart"> <img src="https://img.shields.io/badge/Alerts-19132c?style=flat-square&labelColor=34d399" alt="Alerts">
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/suravisehgal/PlanAgent-Landing-Page">
+        <img src="https://github-readme-stats.shion.dev/api/pin/?username=suravisehgal&repo=PlanAgent-Landing-Page&bg_color=110d1f&border_color=2d234a&title_color=fb7185&text_color=b6adc9&icon_color=f472b6&border_radius=12" width="100%" alt="PlanAgent Web" />
+      </a><br>
+      <sub><b>12 · PRODUCT DESIGN</b> — Responsive marketing and documentation portal for an AI-powered planning workspace tailored to students and teams.</sub><br>
+      <img src="https://img.shields.io/badge/HTML5-19132c?style=flat-square&labelColor=fb7185" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-19132c?style=flat-square&labelColor=fb7185" alt="CSS3"> <img src="https://img.shields.io/badge/UI%2FUX-19132c?style=flat-square&labelColor=fb7185" alt="UI/UX">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/suravisehgal/portfolio">
+        <img src="https://github-readme-stats.shion.dev/api/pin/?username=suravisehgal&repo=portfolio&bg_color=110d1f&border_color=2d234a&title_color=c084fc&text_color=b6adc9&icon_color=f472b6&border_radius=12" width="100%" alt="Developer Portfolio" />
+      </a><br>
+      <sub><b>13 · PERSONAL SITE</b> — Personal engineering portfolio deployed on Vercel showcasing full-stack projects, technical stack, and direct contact links.</sub><br>
+      <img src="https://img.shields.io/badge/JavaScript-19132c?style=flat-square&labelColor=c084fc" alt="JavaScript"> <img src="https://img.shields.io/badge/Vercel-19132c?style=flat-square&labelColor=c084fc" alt="Vercel"> <img src="https://img.shields.io/badge/Portfolio-19132c?style=flat-square&labelColor=c084fc" alt="Portfolio">
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/suravisehgal/suravi_PR1">
+        <img src="https://github-readme-stats.shion.dev/api/pin/?username=suravisehgal&repo=suravi_PR1&bg_color=110d1f&border_color=2d234a&title_color=f472b6&text_color=b6adc9&icon_color=f472b6&border_radius=12" width="100%" alt="Docling File Streaming" />
+      </a><br>
+      <sub><b>14 · DATA PIPELINES</b> — Scalable Python web-page ingestion pipeline adding bind_file_reference file event streaming support under Epic #337.</sub><br>
+      <img src="https://img.shields.io/badge/Python-19132c?style=flat-square&labelColor=f472b6" alt="Python"> <img src="https://img.shields.io/badge/Ingestion-19132c?style=flat-square&labelColor=f472b6" alt="Ingestion"> <img src="https://img.shields.io/badge/Open%20Source-19132c?style=flat-square&labelColor=f472b6" alt="Open Source">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/suravisehgal/vyra_false.pods">
+        <img src="https://github-readme-stats.shion.dev/api/pin/?username=suravisehgal&repo=vyra_false.pods&bg_color=110d1f&border_color=2d234a&title_color=38bdf8&text_color=b6adc9&icon_color=f472b6&border_radius=12" width="100%" alt="Vyra Pods" />
+      </a><br>
+      <sub><b>15 · WEB INTERFACE</b> — Focused HTML/CSS frontend showcase exploring visual product presentation, spacing rhythm, and responsive card layout.</sub><br>
+      <img src="https://img.shields.io/badge/HTML5-19132c?style=flat-square&labelColor=38bdf8" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-19132c?style=flat-square&labelColor=38bdf8" alt="CSS3"> <img src="https://img.shields.io/badge/Frontend-19132c?style=flat-square&labelColor=38bdf8" alt="Frontend">
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/suravisehgal/1st-hacktoberfestPR">
+        <img src="https://github-readme-stats.shion.dev/api/pin/?username=suravisehgal&repo=1st-hacktoberfestPR&bg_color=110d1f&border_color=2d234a&title_color=a78bfa&text_color=b6adc9&icon_color=f472b6&border_radius=12" width="100%" alt="DigitalOcean OpenAPI" />
+      </a><br>
+      <sub><b>16 · OPENAPI SPEC</b> — Hacktoberfest open-source contribution improving clarity and schema alignment in DigitalOcean public OpenAPI v3 specs.</sub><br>
+      <img src="https://img.shields.io/badge/OpenAPI%20v3-19132c?style=flat-square&labelColor=a78bfa" alt="OpenAPI v3"> <img src="https://img.shields.io/badge/Docs-19132c?style=flat-square&labelColor=a78bfa" alt="Docs"> <img src="https://img.shields.io/badge/Open%20Source-19132c?style=flat-square&labelColor=a78bfa" alt="Open Source">
     </td>
   </tr>
 </table>
 
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:110d1f,50:f472b6,100:110d1f&height=3" width="100%" alt="divider" />
+</div>
+
 ## Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=suravisehgal&show_icons=true&bg_color=110d1f&border_color=2d234a&title_color=c084fc&text_color=b6adc9&icon_color=f472b6&border_radius=12" height="165" alt="suravisehgal GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suravisehgal&layout=compact&bg_color=110d1f&border_color=2d234a&title_color=c084fc&text_color=b6adc9&border_radius=12" height="165" alt="suravisehgal top languages" />
+  <img src="https://github-readme-stats.shion.dev/api?username=suravisehgal&show_icons=true&bg_color=110d1f&border_color=2d234a&title_color=c084fc&text_color=b6adc9&icon_color=f472b6&border_radius=12" height="168" alt="suravisehgal GitHub stats" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=suravisehgal&layout=compact&bg_color=110d1f&border_color=2d234a&title_color=c084fc&text_color=b6adc9&border_radius=12" height="168" alt="suravisehgal top languages" />
 </p>
 
 <p align="center">
@@ -189,3 +193,6 @@ Alongside full-stack builds, I practice Data Structures & Algorithms in Python d
 - **DigitalOcean OpenAPI**: [Hacktoberfest PR](https://github.com/suravisehgal/1st-hacktoberfestPR) — Contributed refinements to the OpenAPI v3 specification documenting DigitalOcean public developer endpoints.
 - **Mira AI & Class Harmony**: [Collaborative Builds](https://github.com/suravisehgal/mira-ai_iworkspace) — Collaborated on context-aware multi-step AI workflow tooling and school classroom management systems.
 
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:110d1f,45:1b1333,85:f472b6,100:110d1f&height=110&section=footer&animation=twinkling" width="100%" alt="Footer wave" />
+</div>
